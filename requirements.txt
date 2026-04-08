@@ -1,0 +1,32 @@
+# Core dependencies
+gymnasium>=0.28.0
+numpy>=1.24.0
+pandas>=2.0.0
+pydantic>=2.0.0
+
+# API dependencies
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+python-multipart>=0.0.6
+
+# Dashboard dependencies  
+streamlit>=1.28.0
+plotly>=5.17.0
+
+# LLM dependencies
+openai>=1.0.0
+
+# Testing dependencies
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Data processing
+scipy>=1.11.0
+
+# Development dependencies
+jupyter>=1.0.0
+ipykernel>=6.25.0
+
+# Optional: For MIMIC-III support
+# psycopg2-binary>=2.9.0  # PostgreSQL for MIMIC-III
+# sqlparse>=0.4.4
